@@ -1,6 +1,6 @@
 You are prepared to travel with your family and unwind. What if, though, your child's school has scheduled an exam for that day? So you ought to consider your other possibilities as well. For instance, Singapore Airlines offers flexible amenities to its guests while flying to more than 100 destinations. So, How can I modify the date on my Singapore Airlines airline ticket?
 
-Singapore Airlines gives you the option to modify your ticket date if your **[travel schedule ](https://cheapairlinesfares.com/)**has to be altered. Before purchasing the tickets, everyone is eager, but if the plans change in any way, everything appears to be perplexing. However, you can be ready if you fly Singapore Airlines.
+Singapore Airlines gives you the option to modify your ticket date if your **[travel schedule](https://cheapairlinesfares.com/)**has to be altered. Before purchasing the tickets, everyone is eager, but if the plans change in any way, everything appears to be perplexing. However, you can be ready if you fly Singapore Airlines.
 
 Other than canceling your ticket, you can change your flight dates. You will be able to save money by doing by avoiding cancellation costs.
 
